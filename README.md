@@ -16,18 +16,6 @@
 
 ---
 
-### À propos
-
-Développeur logiciel rigoureux, animé par l'art de concevoir des applications performantes, maintenables et à forte valeur ajoutée.
-
-- **Architectures modernes** : Adepte de la **Clean Architecture**, du **Domain-Driven Design (DDD)** et des principes **SOLID** pour bâtir du code modulaire et pérenne.
-- **Mobile & Multiplateforme** : Conception d'applications mobiles fluides, réactives et offline-first avec **Flutter / Dart** et **React Native / Expo**.
-- **Full-Stack & Backend** : Développement d'APIs RESTful et GraphQL performantes avec **TypeScript**, **Node.js**, **Next.js**, **C# / .NET** et **Python**.
-- **IA Appliquée & RAG** : Intégration pragmatique d'intelligence artificielle (pipelines **RAG haute fidélité**, bases vectorielles, vision par ordinateur, agents autonomes).
-- **Qualité & Sécurité** : Culture des tests automatisés (**Vitest**, **Playwright**), conteneurisation **Docker** et bonnes pratiques de sécurité applicative (OWASP).
-
----
-
 ### Stack technique
 
 #### Langages & Systèmes
@@ -39,34 +27,41 @@ Développeur logiciel rigoureux, animé par l'art de concevoir des applications 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
-#### Frontend & Mobile
+#### Grands Frameworks & Mobile
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
-#### Backend & Architecture
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
-
-#### Bases de données & ORM
+#### Bases de données & Données
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
 
 #### DevOps, Cloud & Tests
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
@@ -77,6 +72,28 @@ Développeur logiciel rigoureux, animé par l'art de concevoir des applications 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75C2?style=flat-square&logo=googlegemini&logoColor=white)
+
+---
+
+### Note aux recruteurs, partenaires et clients
+
+> Les dépôts publics visibles sur ce profil GitHub représentent principalement des projets de démonstration, des prototypes d'expérimentation et des travaux open-source.
+>
+> Les solutions complètes d'envergure, les applications d'entreprise et les architectures déployées en production pour des structures clientes sont hébergées sur des **dépôts privés** (sous clauses de confidentialité / NDA).
+>
+> Si vous souhaitez évaluer du code issu de projets de production, explorer des architectures réelles ou organiser une démonstration technique privée, vous êtes chaleureusement invités à **[me contacter par email](mailto:maximedefa@gmail.com)** ou via **[LinkedIn](https://www.linkedin.com/in/defaleouna)**. Vous pouvez également retrouver l'ensemble de mes études de cas détaillées et démos interactives sur mon **[portfolio](https://maximedefaleouna.work/)**.
+
+---
+
+### À propos
+
+Développeur logiciel rigoureux, animé par l'art de concevoir des applications performantes, maintenables et à forte valeur ajoutée.
+
+- **Architectures modernes** : Adepte de la **Clean Architecture**, du **Domain-Driven Design (DDD)** et des principes **SOLID** pour bâtir du code modulaire et pérenne.
+- **Mobile & Multiplateforme** : Conception d'applications mobiles fluides, réactives et offline-first avec **Flutter / Dart** et **React Native / Expo**.
+- **Full-Stack & Backend** : Développement d'APIs RESTful et GraphQL performantes avec **TypeScript**, **Node.js**, **Next.js**, **C# / .NET**, **Spring Boot** et **Python**.
+- **IA Appliquée & RAG** : Intégration pragmatique d'intelligence artificielle (pipelines **RAG haute fidélité**, bases vectorielles, vision par ordinateur, agents autonomes).
+- **Qualité & Sécurité** : Culture des tests automatisés (**Vitest**, **Playwright**), conteneurisation **Docker** et bonnes pratiques de sécurité applicative (OWASP).
 
 ---
 
